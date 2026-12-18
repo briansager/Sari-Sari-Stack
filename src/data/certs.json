@@ -1,0 +1,52 @@
+[
+  {
+    "id": "cert-github-foundations",
+    "title": "GitHub Foundations Certification",
+    "provider": "GitHub Education",
+    "costRule": "100% free exam voucher via GitHub Student Developer Pack",
+    "eligibility": "Verified college students with school email or student ID",
+    "track": "Git & DevOps",
+    "applyUrl": "https://education.github.com/pack",
+    "lastVerified": "2026-12-01"
+  },
+  {
+    "id": "cert-cs50x-harvard",
+    "title": "CS50x: Introduction to Computer Science",
+    "provider": "HarvardX / CS50",
+    "costRule": "Free CS50 OpenCourseWare certificate upon 70%+ score on all problem sets",
+    "eligibility": "Open to all students worldwide, no institutional email required",
+    "track": "Computer Science",
+    "applyUrl": "https://cs50.harvard.edu/x/",
+    "lastVerified": "2026-12-01"
+  },
+  {
+    "id": "cert-freecodecamp-rwd",
+    "title": "Responsive Web Design & JavaScript Algorithms Certifications",
+    "provider": "freeCodeCamp",
+    "costRule": "100% free forever after completing 5 required certification projects",
+    "eligibility": "Open to all learners and college students globally",
+    "track": "Web Development",
+    "applyUrl": "https://www.freecodecamp.org/learn/",
+    "lastVerified": "2026-12-01"
+  },
+  {
+    "id": "cert-cisco-netacad-cyber",
+    "title": "Introduction to Cybersecurity & Junior Cybersecurity Analyst Path",
+    "provider": "Cisco Networking Academy",
+    "costRule": "Free self-paced course and digital Credly badge upon exam completion",
+    "eligibility": "Open to all college students with a free Skills for All account",
+    "track": "Cybersecurity",
+    "applyUrl": "https://www.netacad.com/courses/introduction-to-cybersecurity",
+    "lastVerified": "2026-12-01"
+  },
+  {
+    "id": "cert-oracle-oci-foundations",
+    "title": "Oracle Cloud Infrastructure Foundations Associate",
+    "provider": "Oracle University",
+    "costRule": "Free training and free online proctored Foundations certification exam",
+    "eligibility": "Open globally to students and self-learners with an Oracle account",
+    "track": "Cloud Computing",
+    "applyUrl": "https://education.oracle.com/oracle-cloud-infrastructure-foundations-associate",
+    "lastVerified": "2026-12-01"
+  }
+]

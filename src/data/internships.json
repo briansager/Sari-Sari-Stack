@@ -1,0 +1,42 @@
+[
+  {
+    "id": "intern-gsoc",
+    "title": "Google Summer of Code (GSoC)",
+    "organization": "Google Open Source",
+    "mode": "Remote",
+    "track": "Open Source Engineering",
+    "deadline": "April (Annual)",
+    "applyUrl": "https://summerofcode.withgoogle.com/",
+    "lastVerified": "2026-12-01"
+  },
+  {
+    "id": "intern-mlh-fellowship",
+    "title": "MLH Fellowship (Software Engineering & Open Source)",
+    "organization": "Major League Hacking",
+    "mode": "Remote",
+    "track": "Software Engineering",
+    "deadline": "Rolling (Spring / Summer / Fall cohorts)",
+    "applyUrl": "https://fellowship.mlh.io/",
+    "lastVerified": "2026-12-01"
+  },
+  {
+    "id": "intern-lfx-mentorship",
+    "title": "LFX Mentorship Program",
+    "organization": "The Linux Foundation",
+    "mode": "Remote",
+    "track": "Cloud Native & Systems",
+    "deadline": "3 Terms Yearly (Spring / Summer / Fall)",
+    "applyUrl": "https://mentorship.lfx.linuxfoundation.org/",
+    "lastVerified": "2026-12-01"
+  },
+  {
+    "id": "intern-ph-startup-ojt",
+    "title": "PH Tech & Startup Student OJT / Engineering Fellowship",
+    "organization": "DEVCON Philippines Partner Network",
+    "mode": "Hybrid",
+    "track": "Full-Stack & Mobile (PH)",
+    "deadline": "Rolling (Check Semester Openings)",
+    "applyUrl": "https://devcon.ph/",
+    "lastVerified": "2026-12-01"
+  }
+]

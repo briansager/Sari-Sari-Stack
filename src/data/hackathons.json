@@ -1,0 +1,46 @@
+[
+  {
+    "id": "hack-bluehacks-admu",
+    "title": "Blue Hacks (Annual Student Hackathon)",
+    "organizer": "CompSAt — Ateneo de Manila University",
+    "dates": "February (Annual Weekend)",
+    "deadline": "Late January",
+    "mode": "On-site (PH)",
+    "prizes": "Cash prizes, sponsor swag, and internship fast-tracks",
+    "registerUrl": "https://compsat.org/",
+    "lastVerified": "2026-12-01"
+  },
+  {
+    "id": "hack-dlsu-hackercup",
+    "title": "DLSU HackerCup",
+    "organizer": "La Salle Computer Society (LSCS)",
+    "dates": "August (Annual Weekend)",
+    "deadline": "Early August",
+    "mode": "Hybrid",
+    "prizes": "PHP cash pool, tech peripherals, and mentorship",
+    "registerUrl": "https://dlsu-lscs.org/",
+    "lastVerified": "2026-12-01"
+  },
+  {
+    "id": "hack-mlh-global-hack-week",
+    "title": "MLH Global Hack Week",
+    "organizer": "Major League Hacking",
+    "dates": "Monthly 7-Day Sprints",
+    "deadline": "Open until sprint end",
+    "mode": "Online",
+    "prizes": "Digital badges, raffle swag, and portfolio projects",
+    "registerUrl": "https://ghw.mlh.io/",
+    "lastVerified": "2026-12-01"
+  },
+  {
+    "id": "hack-nasa-space-apps-ph",
+    "title": "NASA Space Apps Challenge — Philippines Local Events",
+    "organizer": "NASA / Local PH Community Leads",
+    "dates": "October (Annual Global Weekend)",
+    "deadline": "Early October",
+    "mode": "Hybrid",
+    "prizes": "Global finalist nomination, certificates, and local sponsor awards",
+    "registerUrl": "https://www.spaceappschallenge.org/",
+    "lastVerified": "2026-12-01"
+  }
+]

@@ -1,0 +1,85 @@
+{
+  "id": "sliding-window-max-sum-k3",
+  "title": "Fixed Sliding Window: Max Sum of Size K = 3",
+  "topic": "Arrays & Sliding Window",
+  "difficulty": "Beginner",
+  "complexity": {
+    "time": "O(n)",
+    "space": "O(1)"
+  },
+  "viewBox": {
+    "width": 720,
+    "height": 300
+  },
+  "nodes": [
+    { "id": "cell-0", "x": 60, "y": 110, "width": 84, "height": 68, "label": "2", "sublabel": "idx 0", "kind": "cell" },
+    { "id": "cell-1", "x": 160, "y": 110, "width": 84, "height": 68, "label": "1", "sublabel": "idx 1", "kind": "cell" },
+    { "id": "cell-2", "x": 260, "y": 110, "width": 84, "height": 68, "label": "5", "sublabel": "idx 2", "kind": "cell" },
+    { "id": "cell-3", "x": 360, "y": 110, "width": 84, "height": 68, "label": "1", "sublabel": "idx 3", "kind": "cell" },
+    { "id": "cell-4", "x": 460, "y": 110, "width": 84, "height": 68, "label": "3", "sublabel": "idx 4", "kind": "cell" },
+    { "id": "cell-5", "x": 560, "y": 110, "width": 84, "height": 68, "label": "2", "sublabel": "idx 5", "kind": "cell" },
+    { "id": "stat-sum", "x": 160, "y": 224, "width": 170, "height": 52, "label": "0", "sublabel": "windowSum", "kind": "stat" },
+    { "id": "stat-max", "x": 390, "y": 224, "width": 170, "height": 52, "label": "0", "sublabel": "maxSum", "kind": "stat" }
+  ],
+  "edges": [
+    { "id": "edge-0-sum", "x1": 102, "y1": 178, "x2": 215, "y2": 224, "label": "-2", "dashed": true },
+    { "id": "edge-1-sum", "x1": 202, "y1": 178, "x2": 230, "y2": 224, "label": "-1", "dashed": true },
+    { "id": "edge-2-sum", "x1": 302, "y1": 178, "x2": 245, "y2": 224, "label": "-5", "dashed": true },
+    { "id": "edge-3-sum", "x1": 402, "y1": 178, "x2": 270, "y2": 224, "label": "+1" },
+    { "id": "edge-4-sum", "x1": 502, "y1": 178, "x2": 285, "y2": 224, "label": "+3" },
+    { "id": "edge-5-sum", "x1": 602, "y1": 178, "x2": 300, "y2": 224, "label": "+2" },
+    { "id": "edge-sum-max", "x1": 330, "y1": 250, "x2": 390, "y2": 250, "label": "compare" }
+  ],
+  "scenes": [
+    {
+      "id": "scene-1-init",
+      "step": 1,
+      "title": "Build Initial Window [0..2]",
+      "caption": "Sum the first three elements [2, 1, 5] to initialize windowSum at 8 and record maxSum as 8.",
+      "activeNodeIds": ["cell-0", "cell-1", "cell-2", "stat-sum", "stat-max"],
+      "activeEdgeIds": ["edge-sum-max"],
+      "windowBox": { "x": 50, "y": 98, "width": 304, "height": 92, "label": "Window [0..2]" },
+      "statOverrides": { "stat-sum": "8", "stat-max": "8" }
+    },
+    {
+      "id": "scene-2-slide-1",
+      "step": 2,
+      "title": "Slide Right to [1..3]",
+      "caption": "Instead of recomputing all three cells, subtract outgoing index 0 (2) and add incoming index 3 (1), giving 7.",
+      "activeNodeIds": ["cell-1", "cell-2", "cell-3", "stat-sum"],
+      "activeEdgeIds": ["edge-0-sum", "edge-3-sum", "edge-sum-max"],
+      "windowBox": { "x": 150, "y": 98, "width": 304, "height": 92, "label": "Window [1..3]" },
+      "statOverrides": { "stat-sum": "7", "stat-max": "8" }
+    },
+    {
+      "id": "scene-3-slide-2",
+      "step": 3,
+      "title": "Slide Right to [2..4] — New Maximum",
+      "caption": "Subtract outgoing index 1 (1) and add incoming index 4 (3) to reach windowSum 9, updating maxSum to 9.",
+      "activeNodeIds": ["cell-2", "cell-3", "cell-4", "stat-sum", "stat-max"],
+      "activeEdgeIds": ["edge-1-sum", "edge-4-sum", "edge-sum-max"],
+      "windowBox": { "x": 250, "y": 98, "width": 304, "height": 92, "label": "Window [2..4]" },
+      "statOverrides": { "stat-sum": "9", "stat-max": "9" }
+    },
+    {
+      "id": "scene-4-slide-3",
+      "step": 4,
+      "title": "Slide Right to [3..5] — Final Window",
+      "caption": "Subtract outgoing index 2 (5) and add incoming index 5 (2) to get windowSum 6, keeping maxSum at 9.",
+      "activeNodeIds": ["cell-3", "cell-4", "cell-5", "stat-sum"],
+      "activeEdgeIds": ["edge-2-sum", "edge-5-sum", "edge-sum-max"],
+      "windowBox": { "x": 350, "y": 98, "width": 304, "height": 92, "label": "Window [3..5]" },
+      "statOverrides": { "stat-sum": "6", "stat-max": "9" }
+    },
+    {
+      "id": "scene-5-done",
+      "step": 5,
+      "title": "Return Optimal Answer in O(n) Time",
+      "caption": "Each element enters and leaves the window once, so the loop finishes in linear O(n) time returning maxSum 9.",
+      "activeNodeIds": ["cell-2", "cell-3", "cell-4", "stat-max"],
+      "activeEdgeIds": [],
+      "windowBox": { "x": 250, "y": 98, "width": 304, "height": 92, "label": "Best Window [2..4]" },
+      "statOverrides": { "stat-sum": "6", "stat-max": "9" }
+    }
+  ]
+}
